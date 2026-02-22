@@ -15,13 +15,13 @@ using namespace std;
 
 struct Node {
 int value;
-Node\* next;
+Node* next;
 };
 
 // Inserts a new node with the given value at the front of the list.
 // Returns a pointer to the new head.
 Node* push_front(Node* head, int value) {
-Node\* node = new Node;
+Node* node = new Node;
 node->value = value;
 node->next = head;
 return node;
@@ -33,7 +33,7 @@ Node* remove_head(Node* head) {
 if (head == nullptr) {
 return nullptr;
 }
-Node\* oldHead = head;
+Node* oldHead = head;
 head = head->next;
 delete oldHead;
 return head;
@@ -48,7 +48,7 @@ cout << endl;
 }
 
 int main() {
-Node\* head = nullptr;
+Node* head = nullptr;
 
     // Your work goes here.
 
@@ -76,7 +76,7 @@ Write a function called count_nodes that takes a Node\* parameter and returns an
 ### Function signature:
 
 ```cpp
-int count_nodes(Node\* head) {
+int count_nodes(Node* head) {
 // your code here
 }
 ```
@@ -115,7 +115,7 @@ Write a function called contains that takes a Node\* and an int and returns true
 ### Function signature:
 
 ```cpp
-bool contains(Node\* head, int target) {
+bool contains(Node* head, int target) {
 // your code here
 }
 ```
